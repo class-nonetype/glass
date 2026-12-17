@@ -15,7 +15,7 @@ if [ "$version" != 50 ]; then
     [[ "$answer" == [yY]* ]] || exit 1
 fi
 
-sudo apt-get install -y dconf-cli gir1.2-gtop-2.0
+sudo apt-get install -y dconf-cli gir1.2-gtop-2.0 gnome-tweaks gnome-shell-extension-manager
 
 # Keep the current settings and any extension about to be replaced
 backup="$HOME/.local/state/glass/backup-$(date +%Y%m%d-%H%M%S)"

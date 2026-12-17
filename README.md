@@ -8,7 +8,8 @@ Alt+Tab, volume and workspace popups.
 - Ubuntu 26.04 with GNOME 50 (Wayland)
 - `git`
 
-`install.sh` installs the remaining packages with `apt`. The wallpaper, font and icons ship with Ubuntu.
+`install.sh` installs the remaining packages with `apt`, including GNOME Tweaks and Extension Manager.
+The wallpaper, font and icons ship with Ubuntu.
 
 ## Install
 
