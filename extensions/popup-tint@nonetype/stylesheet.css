@@ -1,0 +1,103 @@
+/* Fully transparent Alt+Tab, workspace switcher and volume/brightness OSD (no tint, no blur:
+   blur-switchers and blur-osds are off in Blur my Shell). White content with a soft shadow.
+   #uiGroup makes these rules win over Blur my Shell's light popup style
+   (which forces a white background and black text, icons, level bar and workspace dots).
+   Menus are untouched, except the round Vitals buttons at the end of this file. */
+
+#uiGroup .switcher-list,
+#uiGroup .workspace-switcher,
+#uiGroup .osd-window {
+    background: transparent !important;
+    background-color: transparent !important;
+    border-color: transparent !important;
+    box-shadow: none !important;
+    color: #ffffff !important;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+    icon-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+}
+
+/* Blur my Shell copies the shell theme's background onto popups it does not blur, as an inline
+   !important style that no stylesheet can beat. It reads that background from a copy placed
+   outside #uiGroup; when the copy is transparent it adds nothing. Keep these without #uiGroup. */
+.switcher-list,
+.workspace-switcher,
+.osd-window {
+    background-color: transparent !important;
+}
+
+/* Volume / brightness OSD: white icon, label and level bar */
+#uiGroup .osd-window StIcon,
+#uiGroup .osd-window StLabel {
+    color: #ffffff !important;
+}
+
+#uiGroup .osd-window .level {
+    -barlevel-background-color: rgba(255, 255, 255, 0.35);
+    -barlevel-active-background-color: #ffffff;
+    -barlevel-overdrive-color: #ffd5c4;
+}
+
+/* Alt+Tab: white labels, faint highlight on the selected app */
+#uiGroup .switcher-list .item-box,
+#uiGroup .switcher-list .item-box:hover,
+#uiGroup .switcher-list .item-box:focus,
+#uiGroup .switcher-list .item-box:active,
+#uiGroup .switcher-list .item-box:selected,
+#uiGroup .switcher-list .item-box:highlighted,
+#uiGroup .switcher-list .item-box:checked {
+    color: #ffffff !important;
+}
+
+#uiGroup .switcher-list .item-box:hover {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+#uiGroup .switcher-list .item-box:focus,
+#uiGroup .switcher-list .item-box:selected,
+#uiGroup .switcher-list .item-box:highlighted,
+#uiGroup .switcher-list .item-box:checked {
+    background-color: rgba(255, 255, 255, 0.2) !important;
+    box-shadow: none !important;
+}
+
+#uiGroup .switcher-list .separator {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+#uiGroup .switcher-arrow {
+    border-color: rgba(255, 255, 255, 0.75);
+    color: rgba(255, 255, 255, 0.75);
+}
+
+#uiGroup .switcher-arrow:highlighted {
+    border-color: #ffffff;
+    color: #ffffff;
+}
+
+/* Workspace switcher dots */
+#uiGroup .ws-switcher-indicator {
+    background-color: rgba(255, 255, 255, 0.5);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+#uiGroup .ws-switcher-indicator:active {
+    background-color: #ffffff;
+}
+
+/* Vitals menu: round buttons (refresh, monitor, preferences).
+   Translucent tint instead of the theme's opaque cool gray, so they pick up the
+   menu's warm color and match the highlight of the rows above. */
+#uiGroup .vitals-button-action {
+    background-color: rgba(0, 0, 0, 0.14) !important;
+    border-color: transparent !important;
+    box-shadow: none !important;
+}
+
+#uiGroup .vitals-button-action:hover,
+#uiGroup .vitals-button-action:focus {
+    background-color: rgba(0, 0, 0, 0.22) !important;
+}
+
+#uiGroup .vitals-button-action:active {
+    background-color: rgba(0, 0, 0, 0.30) !important;
+}

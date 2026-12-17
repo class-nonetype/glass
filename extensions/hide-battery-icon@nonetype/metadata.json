@@ -1,0 +1,7 @@
+{
+  "uuid": "hide-battery-icon@nonetype",
+  "name": "Hide Battery Icon",
+  "description": "Hides the battery/power icon from the top panel. The battery stays available in Quick Settings.",
+  "shell-version": ["50"],
+  "version": 1
+}

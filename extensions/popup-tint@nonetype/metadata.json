@@ -1,0 +1,6 @@
+{
+  "uuid": "popup-tint@nonetype",
+  "name": "Popup Tint",
+  "description": "Transparent Alt+Tab, workspace switcher and volume/brightness popups with white content.",
+  "shell-version": ["50"]
+}

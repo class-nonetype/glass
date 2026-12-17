@@ -1,0 +1,21 @@
+# Settings dumps and backups: may hold personal data
+*.ini
+*.dconf
+*.bak
+backup*/
+
+# Secrets
+.env
+.env.*
+
+# Editors and systems
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
